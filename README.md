@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-在放下之中亦有美感。
+深秋的安静，能治愈喧闹的日子。
 
 ### 📝 Blog
 
