@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-深秋的安静，能治愈喧闹的日子。
+最后的叶子落尽，为将至的雪腾出地方。
 
 ### 📝 Blog
 
