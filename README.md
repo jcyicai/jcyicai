@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-最后的叶子落尽，为将至的雪腾出地方。
+十二月开始，一年渐渐变白变软。
 
 ### 📝 Blog
 
