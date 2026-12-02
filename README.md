@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-十二月开始，一年渐渐变白变软。
+一件长大衣，藏着比看起来更多的勇气。
 
 ### 📝 Blog
 
