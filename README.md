@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-一件长大衣，藏着比看起来更多的勇气。
+白昼最短的日子，星子却亮得最久。
 
 ### 📝 Blog
 
