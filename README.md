@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-白昼最短的日子，星子却亮得最久。
+我不怕风暴，因为我正在学习驾驭我的船。
 
 ### 📝 Blog
 
