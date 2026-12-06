@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-我不怕风暴，因为我正在学习驾驭我的船。
+冬夜，不过是换上柔光的白天。
 
 ### 📝 Blog
 
