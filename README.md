@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-冬夜，不过是换上柔光的白天。
+大雪到来，世界翻过更白的一页。
 
 ### 📝 Blog
 
