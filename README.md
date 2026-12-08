@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-大雪到来，世界翻过更白的一页。
+寒风里的白气，是你努力过的证明。
 
 ### 📝 Blog
 
