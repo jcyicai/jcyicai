@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-寒风里的白气，是你努力过的证明。
+一碗简单的饺子，胜过任何盛宴。
 
 ### 📝 Blog
 
