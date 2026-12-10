@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-一碗简单的饺子，胜过任何盛宴。
+只有用心，才能看得清楚。
 
 ### 📝 Blog
 
