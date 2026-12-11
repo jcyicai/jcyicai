@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-只有用心，才能看得清楚。
+即使平凡笨拙，不放弃本身就是闪光点。
 
 ### 📝 Blog
 
