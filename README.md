@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-每一条路都是独特的风景，每一个人都是唯一的存在。
+路灯亮得早了，像耐心的朋友。
 
 ### 📝 Blog
 
