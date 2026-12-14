@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-路灯亮得早了，像耐心的朋友。
+河面的冰，是水在练习耐心。
 
 ### 📝 Blog
 
