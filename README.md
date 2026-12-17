@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-冬日的光，把平常的散步镀成金色。
+最暖的帽子，是亲手织的那顶。
 
 ### 📝 Blog
 
