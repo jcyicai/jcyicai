@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-最暖的帽子，是亲手织的那顶。
+手是凉的，茶是热的，明天有着落。
 
 ### 📝 Blog
 
