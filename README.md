@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-手是凉的，茶是热的，明天有着落。
+封冻的河，也记得自己奔流的方向。
 
 ### 📝 Blog
 
