@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-封冻的河，也记得自己奔流的方向。
+数一数路灯，就没那么孤单。
 
 ### 📝 Blog
 
