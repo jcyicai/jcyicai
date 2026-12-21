@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-数一数路灯，就没那么孤单。
+一年中最长的夜，已经开始转向白天。
 
 ### 📝 Blog
 
