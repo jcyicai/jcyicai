@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-一年中最长的夜，已经开始转向白天。
+冬至：最长的夜，铺好了光的归途。
 
 ### 📝 Blog
 
