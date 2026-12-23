@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-冬至：最长的夜，铺好了光的归途。
+锅里的饺子翻滚，一年被稳稳接住。
 
 ### 📝 Blog
 
