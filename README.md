@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-锅里的饺子翻滚，一年被稳稳接住。
+我们阅读，是为了知道自己并不孤独。
 
 ### 📝 Blog
 
