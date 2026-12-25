@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-我们阅读，是为了知道自己并不孤独。
+愿你攒足勇气，迎接新的太阳。
 
 ### 📝 Blog
 
