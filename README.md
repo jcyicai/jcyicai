@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-越是寒冷，越能体会温暖的重量。
+拉开窗帘，冬日的太阳守约而至。
 
 ### 📝 Blog
 
