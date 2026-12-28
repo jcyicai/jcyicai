@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-拉开窗帘，冬日的太阳守约而至。
+一年正在收拾行囊，缓慢而温柔。
 
 ### 📝 Blog
 
