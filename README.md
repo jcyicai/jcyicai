@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-旧日历，是等着被再讲一遍的故事。
+明天是一张空白页，天气会更好。
 
 ### 📝 Blog
 
