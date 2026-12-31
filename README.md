@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-明天是一张空白页，天气会更好。
+无论明天如何，我们已经拥有了今天。
 
 ### 📝 Blog
 
