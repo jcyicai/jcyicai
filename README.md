@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-无论明天如何，我们已经拥有了今天。
+干杯！新的一年刚刚解锁。
 
 ### 📝 Blog
 
