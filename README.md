@@ -10,7 +10,7 @@ Long-term commitments: waking up early, reading, studying, running, cooking.
 
 ### 🕡 Daily Sentence
 
-干杯！新的一年刚刚解锁。
+一月的光很薄，却很诚实。
 
 ### 📝 Blog
 
